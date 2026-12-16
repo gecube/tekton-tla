@@ -1,0 +1,12 @@
+17:36:53  :  retries=
+17:36:55 Unknown Pending: pod status "Ready":"False"; message: "containers with unready status: [st retries=
+17:36:57 Unknown Running: Not all Steps in the Task have finished executing retries=
+17:37:04 Unknown Pending: pod status "Initialized":"False"; message: "containers with incomplete st retries=TaskRunStopSidecarFailed
+17:37:06 Unknown Running: Not all Steps in the Task have finished executing retries=TaskRunStopSidecarFailed
+17:37:12 False TaskRunStopSidecarFailed: error stopping sidecars of Pod "sc-pod-retry1": pods "sc-p retries=TaskRunStopSidecarFailed
+pods:
+sc-pod          1/2   NotReady   0     19s
+sc-pod-retry1   1/2   NotReady   0     10s
+pod logs of step work:
+  pod/sc-pod: work done
+  pod/sc-pod-retry1: work done

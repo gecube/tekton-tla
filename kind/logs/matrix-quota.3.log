@@ -1,0 +1,8 @@
+PipelineRun: True Succeeded: Tasks Completed: 1 (Failed: 0, Cancelled 0), Skipped: 0
+childReferences: mq-fan-0 mq-fan-1
+TaskRuns:
+mq-fan-0   True   Succeeded
+mq-fan-1   True   Succeeded
+quota events:
+TaskRunsCreationFailed: Failed to create TaskRuns ["mq-fan-0" "mq-fan-1" "mq-fan-2"]: taskruns.tekton.dev "mq-fan-2" is forbidden: exceeded quota: taskruns, requested: count/taskruns.tekton.dev=1, used: count/taskruns.tekton.dev=2, limited: count/taskruns.tekton.dev=2
+InternalError: error creating TaskRuns called [mq-fan-0 mq-fan-1 mq-fan-2] for PipelineTask fan from PipelineRun mq: taskruns.tekton.dev "mq-fan-2" is forbidden: exceeded quota: taskruns, requested: count/taskruns.tekton.dev=1, used: count/taskruns.tekton.dev=2, limited: count/taskruns.tekton.dev=2

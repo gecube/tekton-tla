@@ -1,0 +1,930 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 57 and seed -2501691572547476684 with 14 workers on 14 cores with 2670MB heap and 64MB offheap memory [pid: 1] (Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /spec/PipelineRunMatrix.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/Sequences.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/TLC.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module PipelineRunMatrix
+Starting... (2026-12-16 16:25:49)
+Implied-temporal checking--satisfiability problem has 2 branches.
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-16 16:25:49.
+Checking 2 branches of temporal properties for the current state space with 101812 total distinct states at (2026-12-16 16:25:52)
+Error: Temporal properties were violated.
+
+Error: The following behavior constitutes a counter-example:
+
+State 1: <Initial predicate>
+/\ trPos = 0
+/\ made = {}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 0
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ] >>
+/\ trStream = <<>>
+/\ trLog = <<<<>>, <<>>>>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 2: <SyncPr line 117, col 5 to line 119, col 93 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 1
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ] >>
+/\ trStream = <<>>
+/\ trLog = <<<<>>, <<>>>>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 3: <Cancel line 132, col 5 to line 134, col 102 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 1
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<>>
+/\ trLog = <<<<>>, <<>>>>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 4: <Dequeue line 159, col 5 to line 164, col 59 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 1
+/\ refs = {}
+/\ pc = "start"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<>>
+/\ trLog = <<<<>>, <<>>>>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 5: <Start line 168, col 5 to line 183, col 97 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 1
+/\ refs = {}
+/\ pc = "create"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = 1..2
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<>>
+/\ trLog = <<<<>>, <<>>>>
+/\ names = 1..2
+/\ cfail = 0
+/\ queued = FALSE
+
+State 6: <SyncPr line 117, col 5 to line 119, col 93 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "create"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = 1..2
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<>>
+/\ trLog = <<<<>>, <<>>>>
+/\ names = 1..2
+/\ cfail = 0
+/\ queued = TRUE
+
+State 7: <Create line 201, col 5 to line 218, col 98 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {1}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "create"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {2}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1>>
+/\ trLog = <<<<[cancelReq |-> FALSE, st |-> "Pending"]>>, <<>>>>
+/\ names = 1..2
+/\ cfail = 0
+/\ queued = TRUE
+
+State 8: <Create line 201, col 5 to line 218, col 98 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {1, 2}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "create"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = 1..2
+/\ cfail = 0
+/\ queued = TRUE
+
+State 9: <CondPath line 224, col 5 to line 233, col 76 of module PipelineRunMatrix>
+/\ trPos = 0
+/\ made = {1, 2}
+/\ trSeen = <<0, 0>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "write"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [refs |-> {1, 2}, cond |-> "Unknown", done |-> FALSE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = 1..2
+/\ cfail = 0
+/\ queued = TRUE
+
+State 10: <SyncTr line 122, col 5 to line 125, col 86 of module PipelineRunMatrix>
+/\ trPos = 1
+/\ made = {1, 2}
+/\ trSeen = <<1, 0>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "write"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 1, canceled |-> FALSE]
+/\ desired = [refs |-> {1, 2}, cond |-> "Unknown", done |-> FALSE]
+/\ found = {}
+/\ sfail = 0
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = 1..2
+/\ cfail = 0
+/\ queued = TRUE
+
+State 11: <WriteStatus line 238, col 5 to line 247, col 75 of module PipelineRunMatrix>
+/\ trPos = 1
+/\ made = {}
+/\ trSeen = <<1, 0>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 12: <SyncTr line 122, col 5 to line 125, col 86 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 13: <Dequeue line 159, col 5 to line 164, col 59 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "start"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 2, canceled |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 14: <Start line 168, col 5 to line 183, col 97 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "cancel"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 2, canceled |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 15: <CancelPath line 188, col 5 to line 197, col 56 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "write"
+/\ lpr = [refs |-> {}, cond |-> "Unknown", done |-> FALSE, rv |-> 2, canceled |-> TRUE]
+/\ desired = [refs |-> {}, cond |-> "Cancelled", done |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 16: <WriteStatus line 238, col 5 to line 247, col 75 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   <<[cancelReq |-> FALSE, st |-> "Pending"]>> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 17: <TStart line 141, col 5 to line 143, col 92 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2>>
+/\ trLog = << <<[cancelReq |-> FALSE, st |-> "Pending"]>>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 18: <TStart line 141, col 5 to line 143, col 92 of module PipelineRunMatrix>
+/\ trPos = 2
+/\ made = {}
+/\ trSeen = <<1, 1>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 19: <SyncTr line 122, col 5 to line 125, col 86 of module PipelineRunMatrix>
+/\ trPos = 3
+/\ made = {}
+/\ trSeen = <<1, 2>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 20: <SyncTr line 122, col 5 to line 125, col 86 of module PipelineRunMatrix>
+/\ trPos = 4
+/\ made = {}
+/\ trSeen = <<2, 2>>
+/\ prSeen = 2
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 21: <SyncPr line 117, col 5 to line 119, col 93 of module PipelineRunMatrix>
+/\ trPos = 4
+/\ made = {}
+/\ trSeen = <<2, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 22: <Dequeue line 159, col 5 to line 164, col 59 of module PipelineRunMatrix>
+/\ trPos = 4
+/\ made = {}
+/\ trSeen = <<2, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "start"
+/\ lpr = [refs |-> {}, cond |-> "Cancelled", done |-> TRUE, rv |-> 3, canceled |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 23: <Start line 168, col 5 to line 183, col 97 of module PipelineRunMatrix>
+/\ trPos = 4
+/\ made = {}
+/\ trSeen = <<2, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 24: <TFinish line 146, col 5 to line 148, col 92 of module PipelineRunMatrix>
+/\ trPos = 4
+/\ made = {}
+/\ trSeen = <<2, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"],
+      [cancelReq |-> FALSE, st |-> "Failed"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 25: <SyncTr line 122, col 5 to line 125, col 86 of module PipelineRunMatrix>
+/\ trPos = 5
+/\ made = {}
+/\ trSeen = <<3, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"],
+      [cancelReq |-> FALSE, st |-> "Failed"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = TRUE
+
+State 26: <Dequeue line 159, col 5 to line 164, col 59 of module PipelineRunMatrix>
+/\ trPos = 5
+/\ made = {}
+/\ trSeen = <<3, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "start"
+/\ lpr = [refs |-> {}, cond |-> "Cancelled", done |-> TRUE, rv |-> 3, canceled |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"],
+      [cancelReq |-> FALSE, st |-> "Failed"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 27: <Start line 168, col 5 to line 183, col 97 of module PipelineRunMatrix>
+/\ trPos = 5
+/\ made = {}
+/\ trSeen = <<3, 2>>
+/\ prSeen = 3
+/\ refs = {}
+/\ pc = "idle"
+/\ lpr = [null |-> TRUE]
+/\ desired = [null |-> TRUE]
+/\ found = {}
+/\ sfail = 1
+/\ crashes = 0
+/\ failed = FALSE
+/\ todo = {}
+/\ prLog = << [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 1,
+     canceled |-> FALSE ],
+   [ refs |-> {},
+     cond |-> "Unknown",
+     done |-> FALSE,
+     rv |-> 2,
+     canceled |-> TRUE ],
+   [ refs |-> {},
+     cond |-> "Cancelled",
+     done |-> TRUE,
+     rv |-> 3,
+     canceled |-> TRUE ] >>
+/\ trStream = <<1, 2, 2, 1, 1>>
+/\ trLog = << << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"],
+      [cancelReq |-> FALSE, st |-> "Failed"] >>,
+   << [cancelReq |-> FALSE, st |-> "Pending"],
+      [cancelReq |-> FALSE, st |-> "Running"] >> >>
+/\ names = {}
+/\ cfail = 0
+/\ queued = FALSE
+
+State 28: Stuttering
+Finished checking temporal properties in 00s at 2026-12-16 16:25:52
+108220 states generated, 50906 distinct states found, 12775 states left on queue.
+Finished in 03s at (2026-12-16 16:25:52)

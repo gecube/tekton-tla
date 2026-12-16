@@ -1,0 +1,53 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 45 and seed 4837950632647749566 with 14 workers on 14 cores with 2670MB heap and 64MB offheap memory [pid: 1] (Linux 7.2.12-orbstack-00394-gbecdd6130068 aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /spec/TaskRunPod.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/TLC.tla
+Parsing file /tmp/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module TaskRunPod
+Starting... (2026-12-16 16:29:39)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-16 16:29:39.
+Error: Invariant NoRerun is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ pod = [exists |-> FALSE, phase |-> "None"]
+/\ pfail = 0
+/\ runs = (0 :> 0)
+/\ pdel = 0
+/\ tr = [attempt |-> 0, podName |-> FALSE, cond |-> "Unknown"]
+/\ stepsOk = {}
+
+State 2: <CreatePod line 102, col 5 to line 106, col 41 of module TaskRunPod>
+/\ pod = [exists |-> TRUE, phase |-> "Running"]
+/\ pfail = 0
+/\ runs = (0 :> 1)
+/\ pdel = 0
+/\ tr = [attempt |-> 0, podName |-> TRUE, cond |-> "Unknown"]
+/\ stepsOk = {}
+
+State 3: <Delete line 79, col 5 to line 82, col 45 of module TaskRunPod>
+/\ pod = [exists |-> FALSE, phase |-> "None"]
+/\ pfail = 0
+/\ runs = (0 :> 1)
+/\ pdel = 1
+/\ tr = [attempt |-> 0, podName |-> TRUE, cond |-> "Unknown"]
+/\ stepsOk = {}
+
+State 4: <PodGone line 109, col 5 to line 116, col 41 of module TaskRunPod>
+/\ pod = [exists |-> TRUE, phase |-> "Running"]
+/\ pfail = 0
+/\ runs = (0 :> 2)
+/\ pdel = 1
+/\ tr = [attempt |-> 0, podName |-> TRUE, cond |-> "Unknown"]
+/\ stepsOk = {}
+
+8 states generated, 8 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 4.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 3 and the 95th percentile is 3).
+Finished in 00s at (2026-12-16 16:29:39)
