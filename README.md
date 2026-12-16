@@ -12,7 +12,7 @@ module maps its steps to lines of the code. Shipwright, which runs on top of
 Tekton, is in [../shipwright-tla](../shipwright-tla); both use the stand in
 `kind/`.
 
-Nothing here has been reported upstream yet.
+Reported in [tektoncd/pipeline#11158](https://github.com/tektoncd/pipeline/issues/11158) (overview) and, one per finding below, [#11155](https://github.com/tektoncd/pipeline/issues/11155), [#11156](https://github.com/tektoncd/pipeline/issues/11156), [#11157](https://github.com/tektoncd/pipeline/issues/11157).
 
 | # | Finding | Model (cfg) | kind |
 |---|---|---|---|
